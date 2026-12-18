@@ -95,7 +95,6 @@ public class AccountServiceImpl implements AccountService {
         if(acc != null){
             System.out.println("===== Account Details =====");
             System.out.println("Username: " + acc.getUsername());
-            System.out.println("Password: " + acc.getPassword());
             System.out.println("Balance: $" + acc.getBalance());
             System.out.println("===== Transaction History =====");
             List<Transaction> history = getTransactionHistory();

@@ -11,7 +11,7 @@ public class ApplicationServiceImpl implements ApplicationService {
     private ValidationServiceImpl validationService = new ValidationServiceImpl();
     @Override
     public void start() {
-        System.out.println("................> Hi Sir I hobe to be good <................");
+        System.out.println("Welcome to E-Wallet");
         int counter = 0;
         while (true) {
             System.out.println("Please Enter Your Choice");
